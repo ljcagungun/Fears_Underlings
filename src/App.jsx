@@ -30,6 +30,7 @@
 
 /* --- YOUR IMPORTS GO HERE --- */
 import { userMemo, useState, useEffect } from "react";
+import ShoppingCart from "./components/ShoppingCart";
 
 // STEP 2: Create and export the App component
 // Use: export default function App() { ... }
@@ -113,6 +114,13 @@ export default function App() {
   return (
     <div className="app">
       {/* Shopping Cart */}
+      <ShoppingCart
+        isOpen={cartOpen}
+        onToggleCart={toggleCart}
+        items={cartItems}
+        updateQty={updateCartQty}
+        removeItem={removeFromCart}
+      />
 
       {/* NavBar */}
 
