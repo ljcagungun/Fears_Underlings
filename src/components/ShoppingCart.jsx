@@ -26,7 +26,7 @@ export default function ShoppingCart({
       {!isOpen && (
         <button
           type="button"
-          className="shopping-cart-open-cart"
+          className="shopping-cart-open-top"
           onClick={toggleCart}
           aria-label="Open cart"
         >
@@ -47,7 +47,7 @@ export default function ShoppingCart({
             type="button"
             className="shopping-cart-close"
             onClick={toggleCart}
-            ariaLabel="Close cart"
+            aria-label="Close cart"
           >
             ×
           </button>
@@ -83,7 +83,7 @@ export default function ShoppingCart({
                     type="button"
                     className="shopping-cart-remove"
                     onClick={() => removeItem(item.id)}
-                    ariaLabel={`Remove ${item.name}`}
+                    aria-label={`Remove ${item.name}`}
                   >
                     ×
                   </button>
